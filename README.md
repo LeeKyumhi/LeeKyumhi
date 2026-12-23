@@ -72,6 +72,7 @@ var me = new Developer(
       <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F">
       <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F">
       <img alt="JPA" src="https://img.shields.io/badge/JPA-161B22?style=flat-square&logo=hibernate&logoColor=BCAE79">
+      <img alt="Flask" src="https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=white">
     </td>
   </tr>
   <tr>
@@ -83,6 +84,14 @@ var me = new Developer(
     </td>
   </tr>
   <tr>
+    <td align="right"><b>AI &amp; Data</b></td>
+    <td>
+      <img alt="RAG Systems" src="https://img.shields.io/badge/RAG%20Systems-3B82F6?style=flat-square">
+      <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=EE4C2C">
+      <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow&logoColor=FF6F00">
+    </td>
+  </tr>
+  <tr>
     <td align="right"><b>Front-end</b></td>
     <td>
       <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6">
@@ -90,8 +99,9 @@ var me = new Developer(
     </td>
   </tr>
   <tr>
-    <td align="right"><b>Tools</b></td>
+    <td align="right"><b>Infra &amp; Tools</b></td>
     <td>
+      <img alt="AWS" src="https://img.shields.io/badge/AWS-161B22?style=flat-square">
       <img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED">
       <img alt="Git" src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032">
     </td>
