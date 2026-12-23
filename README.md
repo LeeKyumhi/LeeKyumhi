@@ -26,9 +26,9 @@ var me = new Developer(
         <li><b>User activity API</b> that combines PostgreSQL and MongoDB data.</li>
       </ul>
       <p>
-        <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-14304A?style=flat-square&logo=springsecurity&logoColor=white">
-        <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-14304A?style=flat-square&logo=postgresql&logoColor=white">
-        <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-14304A?style=flat-square&logo=mongodb&logoColor=white">
+        <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F">
+        <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=699ECA">
+        <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -40,8 +40,8 @@ var me = new Developer(
         <li><b>Employee numbers</b> generated from the hire year and a sequence.</li>
       </ul>
       <p>
-        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-14304A?style=flat-square&logo=springboot&logoColor=white">
-        <img alt="JPA" src="https://img.shields.io/badge/JPA-14304A?style=flat-square&logo=hibernate&logoColor=white">
+        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F">
+        <img alt="JPA" src="https://img.shields.io/badge/JPA-161B22?style=flat-square&logo=hibernate&logoColor=BCAE79">
       </p>
     </td>
   </tr>
@@ -54,9 +54,9 @@ var me = new Developer(
         <li><b>1,040 automated tests</b> with Vitest.</li>
       </ul>
       <p>
-        <img alt="React" src="https://img.shields.io/badge/React-14304A?style=flat-square&logo=react&logoColor=white">
-        <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-14304A?style=flat-square&logo=typescript&logoColor=white">
-        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-14304A?style=flat-square&logo=fastapi&logoColor=white">
+        <img alt="React" src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB">
+        <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6">
+        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688">
       </p>
     </td>
   </tr>
@@ -64,9 +64,36 @@ var me = new Developer(
 
 ## Tech
 
-| | |
-|---|---|
-| **Back-end** | <img alt="Java" src="https://img.shields.io/badge/Java-14304A?style=flat-square&logo=openjdk&logoColor=white"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-14304A?style=flat-square&logo=springboot&logoColor=white"> <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-14304A?style=flat-square&logo=springsecurity&logoColor=white"> <img alt="JPA" src="https://img.shields.io/badge/JPA-14304A?style=flat-square&logo=hibernate&logoColor=white"> |
-| **Database** | <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-14304A?style=flat-square&logo=postgresql&logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-14304A?style=flat-square&logo=mongodb&logoColor=white"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-14304A?style=flat-square&logo=supabase&logoColor=white"> |
-| **Front-end** | <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-14304A?style=flat-square&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-14304A?style=flat-square&logo=react&logoColor=white"> |
-| **Tools** | <img alt="Docker" src="https://img.shields.io/badge/Docker-14304A?style=flat-square&logo=docker&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-14304A?style=flat-square&logo=git&logoColor=white"> |
+<table>
+  <tr>
+    <td align="right"><b>Back-end</b></td>
+    <td>
+      <img alt="Java" src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00">
+      <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F">
+      <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F">
+      <img alt="JPA" src="https://img.shields.io/badge/JPA-161B22?style=flat-square&logo=hibernate&logoColor=BCAE79">
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Database</b></td>
+    <td>
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=699ECA">
+      <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248">
+      <img alt="Supabase" src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3FCF8E">
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Front-end</b></td>
+    <td>
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6">
+      <img alt="React" src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB">
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td>
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED">
+      <img alt="Git" src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032">
+    </td>
+  </tr>
+</table>
