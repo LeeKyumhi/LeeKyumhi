@@ -8,7 +8,7 @@ record Developer(String name, String role, String studied, List<String> speaks) 
 var me = new Developer(
     "Kyumhi Lee",
     "Back-end developer",
-    "Business Administration, Sungkyunkwan University",
+    "Business Administration and Software Engineer, Sungkyunkwan University",
     List.of("한국어", "中文 (HSK 6)", "English")
 );
 ```
