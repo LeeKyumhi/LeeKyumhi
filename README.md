@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="Kyumhi Lee, back-end developer. Stack: Java, Spring Boot, JPA. Database: PostgreSQL, MongoDB. Speaks Korean, Chinese and English.">
+<img src="./assets/banner.svg" width="100%" alt="Kyumhi Lee, back-end developer. Stack: Java, Spring Boot, JPA. Database: PostgreSQL, MongoDB.">
 
 ## About me
 
